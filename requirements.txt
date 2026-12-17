@@ -1,0 +1,9 @@
+streamlit>=1.40
+pandas==3.0.5
+numpy
+plotly>=6.0
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib
+requests
+pyarrow
