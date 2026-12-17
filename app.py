@@ -21,6 +21,8 @@ import streamlit as st
 
 st.set_page_config(page_title="ClimaData Colombia", page_icon="🌦️", layout="wide")
 DATOS = Path(__file__).parent / "datos"
+if not (DATOS / "estaciones.parquet").exists() and not (DATOS / "climadata_limpia.db").exists():
+    DATOS = Path(__file__).parent          # por si los archivos de datos se subieron sueltos, junto a app.py
 
 API = "https://www.datos.gov.co/resource/{}.json"
 DATASETS = {"precipitacion": "s54a-sgyg", "temperatura": "sbwg-7ju4", "humedad": "uext-mhny", "presion": "62tk-nxj5"}
